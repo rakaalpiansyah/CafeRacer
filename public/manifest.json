@@ -1,0 +1,21 @@
+{
+    "name": "Cafe Mobile Order",
+    "short_name": "CafeApp",
+    "start_url": "/",
+    "background_color": "#ffffff",
+    "theme_color": "#f97316",
+    "display": "standalone",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "/favicon.svg",
+            "type": "image/png",
+            "sizes": "192x192"
+        },
+        {
+            "src": "/favicon.svg",
+            "type": "image/png",
+            "sizes": "512x512"
+        }
+    ]
+}
